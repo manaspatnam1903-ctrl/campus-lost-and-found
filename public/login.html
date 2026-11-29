@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Register - Campus Lost & Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Sai University Lost & Found</h1>
+    <nav id="navbar"></nav>
+  </header>
+
+  <main class="container">
+    <div class="form-box">
+      <h2 id="formTitle">Login</h2>
+      <form id="authForm">
+        <div class="form-group" id="nameGroup" style="display:none;">
+          <label>Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label>University Email</label>
+          <input type="email" id="email" required placeholder="name@saiuniversity.edu.in">
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="password" required placeholder="Enter password">
+        </div>
+        <button type="submit" class="btn" style="width:100%;">Submit</button>
+      </form>
+      <p style="margin-top: 1rem; text-align:center;">
+        <a href="#" id="toggleAuth">Don't have an account? Register here</a>
+      </p>
+    </div>
+  </main>
+
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

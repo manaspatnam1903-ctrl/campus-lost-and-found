@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Item - Campus Lost & Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Sai University Lost & Found</h1>
+    <nav id="navbar"></nav>
+  </header>
+
+  <main class="container">
+    <div class="form-box">
+      <h2>Report Lost or Found Item</h2>
+      <form id="reportForm">
+        <div class="form-group">
+          <label>Listing Type</label>
+          <select id="type" required>
+            <option value="Lost">Lost Item</option>
+            <option value="Found">Found Item</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Item Name</label>
+          <input type="text" id="title" required placeholder="e.g., Blue Water Bottle">
+        </div>
+        <div class="form-group">
+          <label>Category</label>
+          <select id="category" required>
+            <option value="Electronics">Electronics</option>
+            <option value="ID/Cards">ID/Cards</option>
+            <option value="Books">Books</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Campus Location</label>
+          <input type="text" id="location" required placeholder="e.g., Library, Cafeteria, Block A">
+        </div>
+        <div class="form-group">
+          <label>Date Lost/Found</label>
+          <input type="date" id="date" required>
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <textarea id="description" rows="3" required placeholder="Color, brand, identifying marks..."></textarea>
+        </div>
+        <div class="form-group">
+          <label>Image URL (Optional)</label>
+          <input type="url" id="imageUrl" placeholder="https://example.com/photo.jpg">
+        </div>
+        <button type="submit" class="btn" style="width:100%;">Submit Report</button>
+      </form>
+    </div>
+  </main>
+
+  <script type="module" src="/js/report.js"></script>
+</body>
+</html>

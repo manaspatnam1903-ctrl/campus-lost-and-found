@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Control Panel</h1>
+    <nav id="navbar"></nav>
+  </header>
+
+  <main class="container">
+    <div class="stats-bar" id="statsBar"></div>
+
+    <h2>Manage All Claims</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Claimant</th>
+          <th>Proof</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="allClaimsTable"></tbody>
+    </table>
+
+    <h2 style="margin-top: 2rem;">Manage All Listings</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Type</th>
+          <th>Reported By</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="allItemsTable"></tbody>
+    </table>
+  </main>
+
+  <script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>My Dashboard</h1>
+    <nav id="navbar"></nav>
+  </header>
+
+  <main class="container">
+    <h2>My Reported Items</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Type</th>
+          <th>Location</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="myItemsTable"></tbody>
+    </table>
+
+    <h2 style="margin-top: 2rem;">My Submitted Claims</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Proof Submitted</th>
+          <th>Claim Status</th>
+        </tr>
+      </thead>
+      <tbody id="myClaimsTable"></tbody>
+    </table>
+  </main>
+
+  <script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusTrack | Sai University Lost & Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>CampusTrack • SaiU</h1>
+    <nav id="navbar"></nav>
+  </header>
+
+  <section class="hero-banner">
+    <h2>Lost Something on Campus? Let’s Find It.</h2>
+    <p>Search verified lost & found reports across Sai University blocks, library, cafeteria, and hostels.</p>
+  </section>
+
+  <main class="container">
+    <section class="filters">
+      <input type="text" id="searchInput" placeholder="Search item name or keyword...">
+      <select id="typeFilter">
+        <option value="All">All Listings</option>
+        <option value="Lost">Lost Items</option>
+        <option value="Found">Found Items</option>
+      </select>
+      <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="ID/Cards">ID / Cards</option>
+        <option value="Books">Books</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Other">Other</option>
+      </select>
+      <input type="text" id="locationFilter" placeholder="Campus location...">
+      <select id="sortFilter">
+        <option value="newest">Newest First</option>
+        <option value="oldest">Oldest First</option>
+      </select>
+      <button class="btn" id="applyFiltersBtn">Search Items</button>
+    </section>
+
+    <section id="itemsContainer" class="grid"></section>
+  </main>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
